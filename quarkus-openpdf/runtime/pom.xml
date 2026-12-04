@@ -36,6 +36,11 @@
             <artifactId>openpdf-html</artifactId>
             <version>${openpdf.version}</version>
         </dependency>
+        <!-- Brotli4j is referenced by OpenPDF's BrotliFilter (no longer transitive in Quarkus 4) -->
+        <dependency>
+            <groupId>com.aayushatharva.brotli4j</groupId>
+            <artifactId>brotli4j</artifactId>
+        </dependency>
         <dependency>
             <groupId>org.bouncycastle</groupId>
             <artifactId>bcprov-jdk18on</artifactId>
